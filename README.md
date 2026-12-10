@@ -1,5 +1,7 @@
 # 珍珠上炸计算器 · pearl-tnt-calculator
 
+> **下载**：见 [Releases](https://github.com/Sylph-XiErF/pearl-tnt-calculator/releases)——完整版（含布局预览）/ lite 版（纯计算），双击即用，不需要装运行库。
+
 Minecraft Java 版的「上炸珍珠 TNT 布局查找器」。输入珍珠的坐标与动量，穷举 TNT 的像素偏移、数量与爆炸 tick，
 算出能让珍珠**平射**到目标高度的那几组 TNT 布局。
 
